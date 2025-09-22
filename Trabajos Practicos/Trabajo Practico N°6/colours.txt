@@ -1,0 +1,5 @@
+& C:/Users/agusb/AppData/Local/Microsoft/WindowsApps/python3.11.exe "c:/Users/agusb/OneDrive/Desktop/Organization GTD/Reference Materials/University/Carrera - Ing. en Sistemas/Primer Nivel - Materias Universidad/Algoritmos y Estructura de Datos/Python/Trabajos Practicos/Trabajo Practico N°6/Trabajo Practico N°6.py"
+a
+b
+c
+d
